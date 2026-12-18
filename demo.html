@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the ADUBA technology demonstration, product direction, native mechanisms, and node prototype.">
+  <title>Technology Demonstration | ADUBA</title>
+
+  <link rel="canonical" href="https://aduba.my.id/demo.html">
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: #071426;
+      color: #eef5ff;
+      font-family: 'DM Sans', sans-serif;
+      margin: 0;
+    }
+
+    .demo-header {
+      padding: 22px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ffffff18;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .demo-brand {
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .demo-nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .demo-nav a {
+      color: #b9c9dd;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .demo-nav a:hover {
+      color: #65caff;
+    }
+
+    .demo-container {
+      width: 88%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .demo-hero {
+      padding: 100px 0 55px;
+    }
+
+    .demo-label {
+      color: #65caff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    .demo-hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.1;
+      max-width: 800px;
+      margin: 25px 0;
+    }
+
+    .demo-hero p {
+      color: #a8bad0;
+      max-width: 650px;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    .video-panel {
+      margin-top: 40px;
+      border: 1px solid #ffffff25;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #0d2038;
+    }
+
+    .video-screen {
+      min-height: 300px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(ellipse at center, #173e63, #09182a 75%);
+    }
+
+    .play-icon {
+      width: 65px;
+      height: 65px;
+      border: 1px solid #65caff;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #65caff;
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    .video-screen h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 27px;
+      margin: 10px 0;
+    }
+
+    .video-screen p {
+      color: #a8bad0;
+      max-width: 480px;
+      line-height: 1.7;
+    }
+
+    .video-caption {
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 11px;
+      color: #9eb2c9;
+      letter-spacing: 1px;
+    }
+
+    .status {
+      color: #f0c77a;
+      font-weight: 700;
+    }
+
+    .demo-section {
+      padding: 55px 0 90px;
+    }
+
+    .demo-section h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+    }
+
+    .section-intro {
+      color: #a8bad0;
+      line-height: 1.8;
+      max-width: 650px;
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .demo-card {
+      padding: 27px;
+      background: #10243b;
+      border: 1px solid #ffffff18;
+      border-radius: 10px;
+    }
+
+    .demo-card span {
+      color: #65caff;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .demo-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 21px;
+      margin: 18px 0 12px;
+    }
+
+    .demo-card p {
+      color: #a8bad0;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .demo-card a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #65caff;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .notice {
+      margin-top: 35px;
+      padding: 22px;
+      border-left: 3px solid #65caff;
+      background: #10243b;
+      color: #b9c9dd;
+      line-height: 1.8;
+      font-size: 13px;
+    }
+
+    .demo-footer {
+      padding: 30px 6%;
+      border-top: 1px solid #ffffff18;
+      color: #8296ae;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .demo-header {
+        padding: 20px 6%;
+      }
+
+      .demo-nav {
+        gap: 14px;
+      }
+
+      .demo-nav a {
+        font-size: 12px;
+      }
+
+      .demo-hero {
+        padding: 70px 0 35px;
+      }
+
+      .video-screen {
+        min-height: 260px;
+        padding: 22px;
+      }
+
+      .demo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .demo-section h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="demo-header">
+    <a href="index.html" class="demo-brand">ADUBA</a>
+
+    <nav class="demo-nav">
+      <a href="index.html">Home</a>
+      <a href="#demonstration">Demonstration</a>
+      <a href="#components">Technology</a>
+      <a href="https://github.com/exploreidr-id/ADUBA-NODE" target="_blank">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="demo-container demo-hero">
+      <div class="demo-label">ADUBA TECHNOLOGY DEMONSTRATION</div>
+
+      <h1>See how the concept takes shape.</h1>
+
+      <p>
+        Explore the direction of ADUBA's verifiable digital infrastructure.
+        This page introduces the product vision, native mechanisms,
+        and the current node prototype as development progresses.
+      </p>
+
+      <div class="video-panel" id="demonstration">
+        <div class="video-screen">
+          <div class="play-icon">▶</div>
+
+          <div class="demo-label">DEMONSTRATION VIDEO</div>
+
+          <h2>Technology Demonstration</h2>
+
+          <p>
+            The ADUBA demonstration video is currently being prepared.
+            A walkthrough will be published here when it is ready.
+          </p>
+        </div>
+
+        <div class="video-caption">
+          <span>ADUBA TECHNOLOGY OVERVIEW</span>
+          <span class="status">● IN PREPARATION</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-container demo-section" id="components">
+
+      <div class="demo-label">EXPLORE THE COMPONENTS</div>
+
+      <h2>Inside the ADUBA ecosystem</h2>
+
+      <p class="section-intro">
+        The following sections introduce the product direction
+        and technical components being explored within ADUBA.
+        Their implementation status is described transparently.
+      </p>
+
+      <div class="demo-grid">
+
+        <article class="demo-card">
+          <span>PRODUCT DIRECTION</span>
+
+          <h3>Verification Network</h3>
+
+          <p>
+            A proposed verification service for digital documents,
+            identity-related information, data integrity,
+            and verifiable results across organizations.
+          </p>
+        </article>
+
+        <article class="demo-card">
+          <span>ARCHITECTURE</span>
+
+          <h3>Native Mechanisms</h3>
+
+          <p>
+            Explore the ADUBA concepts of Native Evidence,
+            Native Coordination, and Native Interoperability.
+            These mechanisms remain under development.
+          </p>
+        </article>
+
+        <article class="demo-card">
+          <span>PROTOTYPE</span>
+
+          <h3>ADUBA-NODE</h3>
+
+          <p>
+            Explore the existing ADUBA-NODE prototype
+            and follow the technical development through
+            the project's GitHub repository.
+          </p>
+
+          <a href="https://github.com/exploreidr-id/ADUBA-NODE" target="_blank">
+            Explore GitHub Repository ↗
+          </a>
+        </article>
+
+      </div>
+
+      <div class="notice">
+        <strong>Development Transparency</strong><br>
+        This page is a presentation area for the ADUBA project.
+        Not all proposed capabilities are implemented or available
+        for public testing. Product workflows, architecture,
+        and technical components are being developed progressively.
+        Prototype features and future design concepts should not
+        be interpreted as production-ready services.
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="demo-footer">
+    © <span id="year"></span> ADUBA — Verifiable Digital Infrastructure.
+    Building Trust Through Verifiable Data and Evidence.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
