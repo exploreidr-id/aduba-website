@@ -1,54 +1,64 @@
-# ADUBA Official Website v1.0
+# ADUBA Official Website
 
-Static, mobile-responsive website starter for `https://aduba.my.id`.
+**ADUBA — Verifiable Digital Infrastructure**
 
-## Included
-- `index.html` — homepage and page sections
-- `styles.css` — responsive styling
-- `script.js` — mobile navigation and current footer year
-- `favicon.svg` — ADUBA browser icon
-- `robots.txt` and `sitemap.xml` — basic search-engine discovery files
+Building Trust Through Verifiable Data and Evidence.
 
-## Deploy on Cloudflare Pages via GitHub
-1. Create a GitHub repository, e.g. `aduba-website`.
-2. Upload the contents of this folder to the repository root (not the containing folder).
-3. Cloudflare Dashboard → Workers & Pages → Create application → Pages → Connect to Git.
-4. Select the repository.
-5. Framework preset: None. Build command: leave blank. Build output directory: `/`.
-6. Deploy. In the Pages project, open Custom domains and add `aduba.my.id`; follow Cloudflare's DNS instructions.
+Official Website: https://aduba.my.id
+
+## Website Structure
+
+| File | Description |
+|---|---|
+| `index.html` | ADUBA homepage and project overview |
+| `demo.html` | ADUBA Technology Demonstration page |
+| `styles.css` | Responsive website styling |
+| `script.js` | Mobile navigation and footer functionality |
+| `favicon.svg` | ADUBA browser icon |
+| `robots.txt` | Search engine crawling instructions |
+| `sitemap.xml` | Website sitemap |
 
 ## Technology Demonstration
 
-The `demo.html` page introduces:
+The `demo.html` page introduces the ADUBA technology direction through three main components:
 
-- ADUBA Verification Network.
-- ADUBA Native Mechanisms.
-- ADUBA-NODE prototype.
-- Technology demonstration video section.
+### 1. ADUBA Verification Network
+A proposed verification service focused on digital documents, identity-related information, data integrity, and verifiable results.
 
-The demonstration page is an informational presentation.
-Not all proposed capabilities are implemented or available
-for public testing.
+### 2. ADUBA Native Mechanisms
+An architectural direction exploring:
+- Native Evidence
+- Native Coordination
+- Native Interoperability
 
-## Development Status
+### 3. ADUBA-NODE Prototype
+An existing prototype representing an early stage of ADUBA technical development.
+
+## Development Transparency
 
 ADUBA is under active development.
 
-Existing prototypes, architecture concepts, and future
-product directions are presented separately to maintain
-transparency about implementation status.
+Not all proposed capabilities are implemented or available for public testing.
 
-ADUBA-NODE repository:
+Existing prototypes, architectural concepts, and future product directions are distinguished to maintain transparency about the project's development status.
+
+## Technical Repository
+
+ADUBA-NODE:
 
 https://github.com/exploreidr-id/ADUBA-NODE
 
 ## Deployment
 
-The website is designed as a static website and can be
-deployed using Cloudflare Pages.
+The website is designed as a static website and can be deployed using Cloudflare Pages.
 
-Domain:
-https://aduba.my.id
+- Framework: None
+- Build command: None
+- Build output directory: `/`
+- Domain: https://aduba.my.id
 
-## Before launch
-Review the public contact email and repository link. Confirm every technical status statement is still accurate. The Native Mechanisms are described as research/design directions; ACP, AVM, ADF, and ADU are not presented as audited or production-ready. This is a static informational website, not an operational blockchain explorer or wallet.
+## Project Status
+
+ADUBA is an evolving project focused on building verifiable digital infrastructure.
+
+Beyond Recording Data. Toward Verifiable Evidence.
